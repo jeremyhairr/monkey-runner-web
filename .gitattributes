@@ -1,0 +1,4 @@
+*.pck binary
+*.wasm binary
+*.js text
+*.html text
